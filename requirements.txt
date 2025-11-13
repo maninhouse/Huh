@@ -4,3 +4,4 @@ werkzeug>=0.15.4
 python-dotenv
 pydub~=0.25.1
 openai
+sqlalchemy>=2.0.0
